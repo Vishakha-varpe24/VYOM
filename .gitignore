@@ -1,0 +1,43 @@
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Python environments
+venv/
+.venv/
+backend/venv/
+env/
+ENV/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Node dependencies and builds
+node_modules/
+dist/
+dist-ssr/
+build/
+
+# Logs
+*.log
+
+# Credentials
+credentials/
+secrets/
+*.pem
+*.key
+
+# Local databases
+*.db
+*.sqlite3
+
+# Editor and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
